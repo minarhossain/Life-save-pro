@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeSave Pro - Professional Life Saving Training</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .text-shadow {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+      .container-custom {
+        max-width: 1280px;
+      }
+      .bg-red-custom {
+        background-color: #8c1e20;
+      }
+      .hover-transform:hover {
+        transform: translateY(-5px);
+      }
+      .hover-transform,
+      .card-shadow {
+        transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+          0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 text-gray-800">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+      <div
+        class="container-custom mx-auto px-4 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center space-x-2">
+          <i class="fa-solid fa-heart-pulse text-red-700 text-2xl"></i>
+          <span class="font-bold text-xl text-gray-800">LifeSave Pro</span>
+        </div>
+        <nav class="hidden md:flex space-x-8 text-gray-600 font-medium">
+          <a href="#home" class="hover:text-red-700 transition duration-300"
+            >Home</a
+          >
+          <a href="#services" class="hover:text-red-700 transition duration-300"
+            >Services</a
+          >
+          <a href="#about" class="hover:text-red-700 transition duration-300"
+            >About</a
+          >
+          <a
+            href="#references"
+            class="hover:text-red-700 transition duration-300"
+            >References</a
+          >
+          <a href="#contact" class="hover:text-red-700 transition duration-300"
+            >Contact</a
+          >
+        </nav>
+        <a
+          href="#contact"
+          class="hidden md:block bg-red-700 hover:bg-red-800 text-white font-semibold py-2 px-6 rounded-full shadow-lg transition duration-300"
+        >
+          Book Training
+        </a>
+        <div class="md:hidden">
+          <button id="menu-toggle" class="text-gray-600 focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white px-4 pb-4">
+        <nav class="flex flex-col space-y-2 text-gray-600 font-medium">
+          <a
+            href="#home"
+            class="py-2 hover:bg-gray-200 rounded px-2 transition duration-300"
+            >Home</a
+          >
+          <a
+            href="#services"
+            class="py-2 hover:bg-gray-200 rounded px-2 transition duration-300"
+            >Services</a
+          >
+          <a
+            href="#about"
+            class="py-2 hover:bg-gray-200 rounded px-2 transition duration-300"
+            >About</a
+          >
+          <a
+            href="#references"
+            class="py-2 hover:bg-gray-200 rounded px-2 transition duration-300"
+            >References</a
+          >
+          <a
+            href="#contact"
+            class="py-2 hover:bg-gray-200 rounded px-2 transition duration-300"
+            >Contact</a
+          >
+          <a
+            href="#contact"
+            class="text-center bg-red-700 hover:bg-red-800 text-white font-semibold py-2 px-6 rounded-full shadow-lg transition duration-300 mt-2"
+            >Book Training</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section
+        id="home"
+        class="relative bg-red-700 text-white py-20 md:py-32 overflow-hidden"
+      >
+        <div
+          class="absolute inset-0 bg-cover bg-center opacity-30"
+          style="
+            background-image: url('https://images.unsplash.com/photo-1649652214784-d3e217c145a2?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+          "
+        ></div>
+        <div class="relative container-custom mx-auto px-4 text-center">
+          <div class="bg-black/20 p-6 md:p-12 rounded-lg">
+            <h1
+              class="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-shadow"
+            >
+              Professional <br />
+              life saving training
+            </h1>
+            <p
+              class="mt-4 md:mt-6 text-base md:text-lg max-w-2xl mx-auto text-shadow"
+            >
+              Professional CPR training with hands on practice and official
+              certification. We offer certified training across various health
+              and safety disciplines with a critical emergency responsive skills
+              that is certified.
+            </p>
+            <div
+              class="mt-8 md:mt-10 flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4"
+            >
+              <a
+                href="#contact"
+                class="bg-white text-red-700 font-bold py-3 px-8 rounded-full shadow-lg hover-transform"
+              >
+                Book Training Now
+              </a>
+              <a
+                href="#"
+                class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full shadow-lg hover-transform"
+              >
+                Download Brochure
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="bg-red-800 text-white py-12">
+        <div
+          class="container-custom mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center"
+        >
+          <div>
+            <span class="text-4xl md:text-5xl font-bold">12,000+</span>
+            <p class="mt-1 text-sm md:text-base">People Certified</p>
+          </div>
+          <div>
+            <span class="text-4xl md:text-5xl font-bold">15+</span>
+            <p class="mt-1 text-sm md:text-base">Workshops Held</p>
+          </div>
+          <div>
+            <span class="text-4xl md:text-5xl font-bold">99%</span>
+            <p class="mt-1 text-sm md:text-base">Customer Success</p>
+          </div>
+          <div>
+            <span class="text-4xl md:text-5xl font-bold">500+</span>
+            <p class="mt-1 text-sm md:text-base">Certified Health Experts</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Training Programs Section -->
+      <section id="services" class="py-16 md:py-24">
+        <div class="container-custom mx-auto px-4 text-center">
+          <span class="text-red-700 font-semibold tracking-wider uppercase"
+            >Professional Training Services</span
+          >
+          <h2 class="text-3xl md:text-4xl font-bold mt-2">
+            Comprehensive Safety Training Programs
+          </h2>
+          <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+
+          <!-- Cards Grid -->
+          <div
+            class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8"
+          >
+            <!-- Card 1 -->
+            <div
+              class="relative bg-white rounded-lg overflow-hidden shadow-lg card-shadow hover-transform"
+            >
+              <div
+                class="h-64 bg-cover bg-center"
+                style="
+                  background-image: url('https://images.unsplash.com/photo-1622115297822-a3798fdbe1f6?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+                "
+              ></div>
+              <div class="p-6 text-left">
+                <h3 class="text-xl font-bold text-red-700 mb-2">
+                  CPR Certification
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  Professional CPR training with hands on practice and official
+                  certification. We offer certified training across various
+                  health and safety disciplines with a critical emergency
+                  responsive skills that is certified.
+                </p>
+                <a
+                  href="#contact"
+                  class="absolute bottom-4 right-4 text-red-700 hover:text-red-900 transition duration-300"
+                >
+                  <i class="fas fa-arrow-right text-lg"></i>
+                </a>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div
+              class="relative bg-white rounded-lg overflow-hidden shadow-lg card-shadow hover-transform"
+            >
+              <div
+                class="h-64 bg-cover bg-center"
+                style="
+                  background-image: url('https://plus.unsplash.com/premium_photo-1663040618416-b97168bb07c9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+                "
+              ></div>
+              <div class="p-6 text-left">
+                <h3 class="text-xl font-bold text-red-700 mb-2">
+                  First Aid Training
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  Professional First Aid training covers various emergency
+                  response, injury management, and care for adults and children.
+                </p>
+                <a
+                  href="#contact"
+                  class="absolute bottom-4 right-4 text-red-700 hover:text-red-900 transition duration-300"
+                >
+                  <i class="fas fa-arrow-right text-lg"></i>
+                </a>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div
+              class="relative bg-white rounded-lg overflow-hidden shadow-lg card-shadow hover-transform"
+            >
+              <div
+                class="h-64 bg-cover bg-center"
+                style="
+                  background-image: url('https://images.unsplash.com/photo-1743422854524-d441d3724d06?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+                "
+              ></div>
+              <div class="p-6 text-left">
+                <h3 class="text-xl font-bold text-red-700 mb-2">
+                  Fire Safety Training
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  Fire safety training provides a comprehensive guide for
+                  workplace compliance and emergency preparedness.
+                </p>
+                <a
+                  href="#contact"
+                  class="absolute bottom-4 right-4 text-red-700 hover:text-red-900 transition duration-300"
+                >
+                  <i class="fas fa-arrow-right text-lg"></i>
+                </a>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div
+              class="relative bg-white rounded-lg overflow-hidden shadow-lg card-shadow hover-transform"
+            >
+              <div
+                class="h-64 bg-cover bg-center"
+                style="
+                  background-image: url('https://images.unsplash.com/photo-1713689824345-c86fd9e2e06b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+                "
+              ></div>
+              <div class="p-6 text-left">
+                <h3 class="text-xl font-bold text-red-700 mb-2">
+                  Corporate Training
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  A comprehensive training program designed for businesses and
+                  organizations of all sizes.
+                </p>
+                <a
+                  href="#contact"
+                  class="absolute bottom-4 right-4 text-red-700 hover:text-red-900 transition duration-300"
+                >
+                  <i class="fas fa-arrow-right text-lg"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certification Path Section -->
+      <section class="py-16 md:py-24 bg-red-50">
+        <div class="container-custom mx-auto px-4 text-center">
+          <div
+            class="flex items-center justify-center mb-2 text-gray-500 font-medium"
+          >
+            <i class="fa-solid fa-graduation-cap text-lg mr-2"></i>
+            <span>Certification Courses</span>
+          </div>
+          <h2 class="text-3xl md:text-4xl font-bold">
+            Choose Your Certification Path
+          </h2>
+          <p class="mt-2 text-gray-600 max-w-2xl mx-auto">
+            Professional certification programs designed for individuals and
+            organizations.
+          </p>
+
+          <div class="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Card 1: Basic Life Support (BLS) -->
+            <div
+              class="relative bg-white rounded-lg shadow-lg overflow-hidden flex flex-col card-shadow hover-transform"
+            >
+              <div class="relative">
+                <img
+                  src="https://images.unsplash.com/photo-1633488781325-d36e6818d0c8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  alt="Basic Life Support Training"
+                  class="w-full h-auto object-cover"
+                />
+                <div class="absolute inset-0 bg-red-700 opacity-20"></div>
+                <span
+                  class="absolute top-4 right-4 bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded-full"
+                  >Most Popular</span
+                >
+                <div
+                  class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-sm font-semibold"
+                >
+                  4 hours
+                </div>
+                <div
+                  class="absolute bottom-4 right-4 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-sm font-semibold"
+                >
+                  $89
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col text-left">
+                <h3 class="text-2xl font-bold text-gray-800 mb-1">
+                  Basic Life Support (BLS)
+                </h3>
+                <span class="text-sm text-red-700 font-semibold mb-4"
+                  >American Heart Association Certified</span
+                >
+                <ul class="space-y-2 text-gray-600 text-sm flex-1">
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Adult & Child CPR
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    AED Training
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Choking Response
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Official AHA Certification
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Hands-on Practice
+                  </li>
+                </ul>
+                <a
+                  href="#contact"
+                  class="mt-6 w-full text-center bg-red-700 hover:bg-red-800 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition duration-300"
+                >
+                  Enroll Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Card 2: First Aid Essentials -->
+            <div
+              class="relative bg-white rounded-lg shadow-lg overflow-hidden flex flex-col card-shadow hover-transform"
+            >
+              <div class="relative">
+                <img
+                  src="https://images.unsplash.com/photo-1649260257572-91bf6f94cff6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  alt="First Aid Essentials Training"
+                  class="w-full h-auto object-cover"
+                />
+                <div class="absolute inset-0 bg-red-700 opacity-20"></div>
+                <div
+                  class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-sm font-semibold"
+                >
+                  6 hours
+                </div>
+                <div
+                  class="absolute bottom-4 right-4 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-sm font-semibold"
+                >
+                  $129
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col text-left">
+                <h3 class="text-2xl font-bold text-gray-800 mb-1">
+                  First Aid Essentials
+                </h3>
+                <span class="text-sm text-red-700 font-semibold mb-4"
+                  >Comprehensive Emergency Response</span
+                >
+                <ul class="space-y-2 text-gray-600 text-sm flex-1">
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Wound Care & Bandaging
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Emergency Assessment
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Medical Emergencies
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Workplace Safety
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Certification Valid 2 Years
+                  </li>
+                </ul>
+                <a
+                  href="#contact"
+                  class="mt-6 w-full text-center bg-red-700 hover:bg-red-800 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition duration-300"
+                >
+                  Enroll Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Card 3: Fire Safety & Prevention -->
+            <div
+              class="relative bg-white rounded-lg shadow-lg overflow-hidden flex flex-col card-shadow hover-transform"
+            >
+              <div class="relative">
+                <img
+                  src="https://images.unsplash.com/photo-1575867094974-9e16b6f55360?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  alt="Fire Safety & Prevention Training"
+                  class="w-full h-auto object-cover"
+                />
+                <div class="absolute inset-0 bg-red-700 opacity-20"></div>
+                <div
+                  class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-sm font-semibold"
+                >
+                  3 hours
+                </div>
+                <div
+                  class="absolute bottom-4 right-4 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-sm font-semibold"
+                >
+                  $79
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col text-left">
+                <h3 class="text-2xl font-bold text-gray-800 mb-1">
+                  Fire Safety & Prevention
+                </h3>
+                <span class="text-sm text-red-700 font-semibold mb-4"
+                  >OSHA Compliant Training</span
+                >
+                <ul class="space-y-2 text-gray-600 text-sm flex-1">
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Fire Extinguisher Use
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Evacuation Procedures
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Fire Prevention
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    OSHA Compliance
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                    Workplace Safety
+                  </li>
+                </ul>
+                <a
+                  href="#contact"
+                  class="mt-6 w-full text-center bg-red-700 hover:bg-red-800 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition duration-300"
+                >
+                  Enroll Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Section -->
+      <section
+        id="about"
+        class="container-custom mx-auto rounded bg-red-800 text-white py-16 md:py-24"
+      >
+        <div class="container-custom mx-auto px-4 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold">
+            Why Choose LifeSave Pro?
+          </h2>
+          <div
+            class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+          >
+            <!-- Feature 1 -->
+            <div class="flex flex-col items-center text-center">
+              <i class="fas fa-user-tie text-4xl mb-4"></i>
+              <h3 class="text-xl font-bold mb-2">Expert Instructors</h3>
+              <p class="text-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore.
+              </p>
+            </div>
+            <!-- Feature 2 -->
+            <div class="flex flex-col items-center text-center">
+              <i class="fas fa-hand-holding-heart text-4xl mb-4"></i>
+              <h3 class="text-xl font-bold mb-2">Hands On Training</h3>
+              <p class="text-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore.
+              </p>
+            </div>
+            <!-- Feature 3 -->
+            <div class="flex flex-col items-center text-center">
+              <i class="fas fa-certificate text-4xl mb-4"></i>
+              <h3 class="text-xl font-bold mb-2">Official Certification</h3>
+              <p class="text-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore.
+              </p>
+            </div>
+            <!-- Feature 4 -->
+            <div class="flex flex-col items-center text-center">
+              <i class="fas fa-calendar-alt text-4xl mb-4"></i>
+              <h3 class="text-xl font-bold mb-2">Flexible Scheduling</h3>
+              <p class="text-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="references" class="py-16 md:py-24">
+        <div class="container-custom mx-auto px-4 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold">
+            Trusted by Professionals
+          </h2>
+          <p class="mt-2 text-gray-600 max-w-2xl mx-auto">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore.
+          </p>
+          <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Testimonial Card 1 -->
+            <div
+              class="bg-white rounded-lg p-6 shadow-lg card-shadow hover-transform"
+            >
+              <p class="text-sm italic text-gray-700">
+                "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam."
+              </p>
+              <div class="flex items-center mt-4 space-x-4">
+                <img
+                  src="https://img.freepik.com/free-photo/close-up-portrait-handsome-smiling-young-man-white-t-shirt-blurry-outdoor-nature_176420-6305.jpg?semt=ais_incoming&w=740&q=80"
+                  alt="Alex J"
+                  class="w-12 h-12 rounded-full"
+                />
+                <div>
+                  <h4 class="font-bold">Alex Johnson</h4>
+                  <p class="text-sm text-gray-500">Certified LifeSave System</p>
+                </div>
+              </div>
+            </div>
+            <!-- Testimonial Card 2 -->
+            <div
+              class="bg-white rounded-lg p-6 shadow-lg card-shadow hover-transform"
+            >
+              <p class="text-sm italic text-gray-700">
+                "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam."
+              </p>
+              <div class="flex items-center mt-4 space-x-4">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQrhROv7dmpTHTNnBPcAgKEW_TZDLSILTBRw&s"
+                  alt="Maria B"
+                  class="w-12 h-12 rounded-full"
+                />
+                <div>
+                  <h4 class="font-bold">Maria Benard</h4>
+                  <p class="text-sm text-gray-500">LifeSave Instructor</p>
+                </div>
+              </div>
+            </div>
+            <!-- Testimonial Card 3 -->
+            <div
+              class="bg-white rounded-lg p-6 shadow-lg card-shadow hover-transform"
+            >
+              <p class="text-sm italic text-gray-700">
+                "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam."
+              </p>
+              <div class="flex items-center mt-4 space-x-4">
+                <img
+                  src="https://media.istockphoto.com/id/1147066751/photo/hispanic-adult-standing-outside-and-smiling.jpg?s=612x612&w=0&k=20&c=5BWiJRFV-eqg7gDFlu8khQ7Eol_dvsip0Ds2p_zDwAo="
+                  alt="John S"
+                  class="w-12 h-12 rounded-full"
+                />
+                <div>
+                  <h4 class="font-bold">John Smith</h4>
+                  <p class="text-sm text-gray-500">
+                    Certified LifeSave Instructor
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section
+        class="container-custom mx-auto rounded bg-red-800 text-white py-16 md:py-24 text-center"
+      >
+        <div class="container-custom mx-auto px-4">
+          <h2 class="text-3xl md:text-4xl font-bold">Ready to Save Lives?</h2>
+          <p class="mt-4 text-base md:text-lg max-w-2xl mx-auto">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <div
+            class="mt-8 flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4"
+          >
+            <a
+              href="#"
+              class="bg-white text-red-700 font-bold py-3 px-8 rounded-full shadow-lg hover-transform"
+            >
+              Schedule Training
+            </a>
+            <a
+              href="#"
+              class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full shadow-lg hover-transform"
+            >
+              Call (555) 123-4567
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form Section -->
+      <section id="contact" class="py-16 md:py-24">
+        <div class="container-custom mx-auto px-4 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold">Get Started Today</h2>
+          <p class="mt-2 text-gray-600 max-w-3xl mx-auto">
+            Let us know what you need and we'll help you schedule your
+            certification.
+          </p>
+          <form
+            class="mt-12 max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8"
+          >
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="flex flex-col">
+                <label
+                  for="name"
+                  class="text-left text-sm font-medium text-gray-700 mb-1"
+                  >Your Name</label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Name"
+                  class="rounded-md border-gray-300 shadow-sm focus:border-red-500 focus:ring focus:ring-red-500 focus:ring-opacity-50 transition duration-300"
+                />
+              </div>
+              <div class="flex flex-col">
+                <label
+                  for="email"
+                  class="text-left text-sm font-medium text-gray-700 mb-1"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email Address"
+                  class="rounded-md border-gray-300 shadow-sm focus:border-red-500 focus:ring focus:ring-red-500 focus:ring-opacity-50 transition duration-300"
+                />
+              </div>
+              <div class="flex flex-col">
+                <label
+                  for="phone"
+                  class="text-left text-sm font-medium text-gray-700 mb-1"
+                  >Phone Number</label
+                >
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Phone Number"
+                  class="rounded-md border-gray-300 shadow-sm focus:border-red-500 focus:ring focus:ring-red-500 focus:ring-opacity-50 transition duration-300"
+                />
+              </div>
+              <div class="flex flex-col">
+                <label
+                  for="city"
+                  class="text-left text-sm font-medium text-gray-700 mb-1"
+                  >City</label
+                >
+                <input
+                  type="text"
+                  id="city"
+                  name="city"
+                  placeholder="City"
+                  class="rounded-md border-gray-300 shadow-sm focus:border-red-500 focus:ring focus:ring-red-500 focus:ring-opacity-50 transition duration-300"
+                />
+              </div>
+            </div>
+            <div class="mt-6 flex flex-col">
+              <label
+                for="message"
+                class="text-left text-sm font-medium text-gray-700 mb-1"
+                >Tell us about your training needs:</label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Your message..."
+                class="rounded-md border-gray-300 shadow-sm focus:border-red-500 focus:ring focus:ring-red-500 focus:ring-opacity-50 transition duration-300"
+              ></textarea>
+            </div>
+            <div class="mt-6">
+              <button
+                type="submit"
+                class="w-full bg-red-700 hover:bg-red-800 text-white font-semibold py-3 px-6 rounded-md shadow-lg transition duration-300"
+              >
+                Send Message & Get Free Consultation
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-red-800 text-white py-12">
+      <div
+        class="container-custom mx-auto px-4 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8"
+      >
+        <!-- Col 1: Logo & About -->
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <i class="fa-solid fa-heart-pulse text-red-400 text-2xl"></i>
+            <span class="font-bold text-xl">LifeSave Pro</span>
+          </div>
+          <p class="text-sm text-gray-300">
+            Leading professional CPR, First Aid, and fire safety training and
+            certified instruction.
+          </p>
+          <div class="flex space-x-4 mt-4 text-gray-300">
+            <a
+              href="#"
+              aria-label="Facebook"
+              class="hover:text-red-400 transition duration-300"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="#"
+              aria-label="Twitter"
+              class="hover:text-red-400 transition duration-300"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              href="#"
+              aria-label="Instagram"
+              class="hover:text-red-400 transition duration-300"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="#"
+              aria-label="LinkedIn"
+              class="hover:text-red-400 transition duration-300"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+        <!-- Col 2: Services -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Training Programs</h3>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li><a href="#" class="hover:underline">CPR Certification</a></li>
+            <li><a href="#" class="hover:underline">First Aid Training</a></li>
+            <li>
+              <a href="#" class="hover:underline">Fire Safety Training</a>
+            </li>
+            <li><a href="#" class="hover:underline">Corporate Training</a></li>
+            <li><a href="#" class="hover:underline">Shop Training</a></li>
+          </ul>
+        </div>
+        <!-- Col 3: Contact Info -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Contact Information</h3>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li class="flex items-center">
+              <i class="fas fa-map-marker-alt mr-2"></i> 123 Street, City, State
+              12345
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-phone-alt mr-2"></i> +1 (555) 123-4567
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-envelope mr-2"></i> info@lifesavepro.com
+            </li>
+          </ul>
+        </div>
+        <!-- Col 4: Shop Training -->
+        <div class="lg:pl-8">
+          <h3 class="font-bold text-lg mb-4">Shop Training</h3>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li>
+              <a href="#" class="hover:underline">Health Training Aids</a>
+            </li>
+            <li>
+              <a href="#" class="hover:underline">Office Training Kits</a>
+            </li>
+            <li><a href="#" class="hover:underline">Home Training Kits</a></li>
+            <li><a href="#" class="hover:underline">First Aid Kits</a></li>
+            <li><a href="#" class="hover:underline">Medical Supplies</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div
+        class="container-custom mx-auto px-4 mt-8 pt-4 border-t border-gray-700 text-center text-sm text-gray-400"
+      >
+        <p>&copy; 2024 LifeSave Pro - Training Center. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const menuToggle = document.getElementById("menu-toggle");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuToggle.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+      });
+    </script>
+  </body>
+</html>
